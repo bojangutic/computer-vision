@@ -39,5 +39,34 @@ Singidunum University, 2026/27. Author: Bojan Gutić.
 | 11 | Object detection | [Open in Colab](https://colab.research.google.com/github/bojangutic/computer-vision/blob/main/notebooks/s11-object-detection.ipynb) | [s11-object-detection.ipynb](notebooks/s11-object-detection.ipynb) |
 | 12 | Segmentation and the final project | [Open in Colab](https://colab.research.google.com/github/bojangutic/computer-vision/blob/main/notebooks/s12-segmentation-and-project.ipynb) | [s12-segmentation-and-project.ipynb](notebooks/s12-segmentation-and-project.ipynb) |
 
+## Working on your own computer
+
+In class we use Colab, but the notebooks also run locally without changes. You need Python 3.11 or 3.12 and about
+2 GB of disk space. Download this repository (*Code → Download ZIP*, or `git clone`), open a terminal in its folder, then:
+
+Windows (PowerShell):
+
+```powershell
+py -3.11 -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+jupyter lab
+```
+
+macOS and Linux:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+jupyter lab
+```
+
+Open the session's notebook from the `notebooks` folder (or use VS Code with the Python and Jupyter extensions and
+pick the `.venv` kernel). The first run needs internet: images, the flower photos (about 220 MB) and pretrained
+weights are downloaded once. Everything runs on a CPU; training in Sessions 7–10 just takes a few minutes. TensorFlow
+uses an NVIDIA GPU only on Linux or WSL2, with `pip install "tensorflow[and-cuda]"`. See the introduction of the
+handbook for details.
+
 Photos from the TensorFlow flowers dataset are licensed under CC BY 2.0; the credits for every photo shown are at
 the end of the handbook.
