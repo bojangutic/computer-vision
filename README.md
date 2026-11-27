@@ -37,7 +37,7 @@ Singidunum University, 2026/27. Author: Bojan Gutić.
 | 9 | Transfer learning | [Open in Colab](https://colab.research.google.com/github/bojangutic/computer-vision/blob/main/notebooks/s09-transfer-learning.ipynb) | [s09-transfer-learning.ipynb](notebooks/s09-transfer-learning.ipynb) |
 | 10 | Imbalanced and multi-label data | [Open in Colab](https://colab.research.google.com/github/bojangutic/computer-vision/blob/main/notebooks/s10-imbalance-and-multilabel.ipynb) | [s10-imbalance-and-multilabel.ipynb](notebooks/s10-imbalance-and-multilabel.ipynb) |
 | 11 | Object detection | [Open in Colab](https://colab.research.google.com/github/bojangutic/computer-vision/blob/main/notebooks/s11-object-detection.ipynb) | [s11-object-detection.ipynb](notebooks/s11-object-detection.ipynb) |
-| 12 | Segmentation and the final project | [Open in Colab](https://colab.research.google.com/github/bojangutic/computer-vision/blob/main/notebooks/s12-segmentation-and-project.ipynb) | [s12-segmentation-and-project.ipynb](notebooks/s12-segmentation-and-project.ipynb) |
+| 12 | Segmentation | [Open in Colab](https://colab.research.google.com/github/bojangutic/computer-vision/blob/main/notebooks/s12-segmentation.ipynb) | [s12-segmentation.ipynb](notebooks/s12-segmentation.ipynb) |
 
 ## Working on your own computer
 
